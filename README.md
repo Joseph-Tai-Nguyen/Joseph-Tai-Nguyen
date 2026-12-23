@@ -6,15 +6,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Bridging+Business+Operations+and+Technology;Building+Intelligent+Business+Applications;Engineering+Data+Pipelines+%26+Automation;Applying+AI+to+Real-World+Business+Problems;From+Applied+Research+to+Production+Solutions" alt="Typing introduction" />
 </p>
 
-<p align="center">
+<!--<p align="center">
   <a href="https://github.com/Joseph-Tai-Nguyen">
     <img src="https://img.shields.io/github/followers/Joseph-Tai-Nguyen?label=Followers&style=social" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Joseph-Tai-Nguyen&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+</p>-->
 
 <p align="center">
-  📍 Canada 🇨🇦
+  📍 Canada 🇨🇦 🤝 🇺🇸 USA 
   <br/>
   🌎 North America
 </p>
@@ -40,9 +40,9 @@ class JosephNguyen:
 
         self.roles = [
             "Business Systems Specialist",
-            "Applications Specialist",
+            "Enterprise Integration",
             "Data Analyst",
-            "Software Developer"
+            "Application Programmer"
         ]
 
         self.core_focus = [
@@ -54,7 +54,6 @@ class JosephNguyen:
         ]
 
         self.interests = [
-            "Machine Learning",
             "AI Agents & LLM Applications",
             "Data Architecture",
             "Scalable Business Applications"
@@ -232,7 +231,7 @@ The architectural direction includes Qwen vision models, Python/Next.js applicat
 </p>
 
 <p align="center">
-  📍 Canada 🇨🇦
+  📍 Canada 🇨🇦 🤝 🇺🇸 USA
   <br/>
   🌎 Connecting with technology professionals and businesses across North America.
 </p>
